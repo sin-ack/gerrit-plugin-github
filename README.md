@@ -19,6 +19,7 @@ Bridge **GitHub** and **Gerrit Code Review** seamlessly — keep Gerrit as the s
 
 ## Table of Contents
 
+- [Why Use Gerrit and GitHub Together?](#why-use-gerrit-and-github-together)
 - [Features](#features)
   - [Two-App Security Model & Authentication](#two-app-security-model--authentication)
   - [Repository Import & Replication](#repository-import--replication)
@@ -36,6 +37,37 @@ Bridge **GitHub** and **Gerrit Code Review** seamlessly — keep Gerrit as the s
   - [Standalone Build (Bzlmod)](#standalone-build-bzlmod)
   - [In-Tree Gerrit Build](#in-tree-gerrit-build)
   - [Building `singleusergroup`](#building-singleusergroup)
+
+---
+
+## Why Use Gerrit and GitHub Together?
+
+Many people see Gerrit and GitHub as opposites: the pull-request model adopted
+by GitHub is often used as a "shortcut" compared to the more comprehensive and
+structured code-review process in Gerrit. Gerrit provides a more correct model
+of change and review management, based on interdiffs:
+https://gist.github.com/thoughtpolice/9c45287550a56b2047c6311fbadebed2
+
+There are many discussion threads on the topic of using both together:
+- http://programmers.stackexchange.com/questions/173262/gerrit-code-review-or-githubs-fork-and-pull-model
+- http://stackoverflow.com/questions/2451644/gerrit-with-github
+- http://julien.danjou.info/blog/2013/rant-about-github-pull-request-workflow-implementation
+
+Having GitHub as a way to contribute and use a project is however still useful:
+
+- **Reach & discoverability** — GitHub is where most open-source contributors
+  already live, making projects easy to discover and follow.
+- **Offloaded read traffic** — Hosting a public replica on GitHub absorbs
+  everyday `git clone` and `git fetch` traffic.
+- **Low barrier to entry** — First-time and drive-by contributors can open pull
+  requests using the GitHub workflow they already know, without having to learn
+  Gerrit up front.
+- **Structured code review & governance** — Gerrit remains the source of truth,
+  providing fine-grained ACLs, patch-set-based review, relation chains, and
+  strict submit requirements.
+
+So those preferring the better code-review UX of Gerrit can still keep their
+project approachable by using this plugin's integration.
 
 ---
 
